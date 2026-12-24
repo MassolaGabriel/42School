@@ -13,14 +13,9 @@ The code in this repository follows the peer-to-peer learning methodology and th
 ## 📂 Repository Structure
 <pre>
 42school/
-├── piscine/
-│   ├── shell00/
-│   ├── shell01/
-│   ├── c00/
-│   ├── c01/
-│   ├── ...
-│   └── rush/       # Group projects (e.g., Rush01, Rush02)
 └── common_core/    # Main curriculum projects
+    ├── 00-piscine-reloaded/  # Recap of exercises performed in the piscine
+    ├── ...
 </pre>
 
 ## ⚠️ Disclaimer
